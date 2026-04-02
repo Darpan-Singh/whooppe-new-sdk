@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Whoopie</string>
+    <string name="title_home">Account</string>
+    <string name="title_dashboard">Check-In</string>
+    <string name="title_notifications">Alerts</string>
+    <string name="stats">Performance</string>
+    <string name="organizer_name">Organizer Name</string>
+
+    <!-- Login -->
+    <string name="login_tagline">Smart Facial Ticketing for Events</string>
+    <string name="login_portal_label">ORGANISER PORTAL</string>
+    <string name="login_button">Sign In</string>
+    <string name="login_error">Invalid credentials. Please try again.</string>
+
+    <!-- Organiser -->
+    <string name="section_contact">Contact Information</string>
+    <string name="section_about">About</string>
+    <string name="section_stats">Performance Overview</string>
+    <string name="label_total_events">Total Events</string>
+    <string name="label_active_events">Active Events</string>
+    <string name="label_revenue">Revenue</string>
+    <string name="label_your_events">Your Events</string>
+
+    <!-- Event Detail -->
+    <string name="btn_face_checkin">Begin Face Check-In</string>
+    <string name="label_event_date">Date</string>
+    <string name="label_event_location">Location</string>
+    <string name="label_event_status">Status</string>
+    <string name="label_event_description">Description</string>
+
+    <!-- Dashboard -->
+    <string name="checkin_position_face">Position your face within the frame</string>
+    <string name="checkin_hold_still">Hold still — scanning…</string>
+    <string name="checkin_success">Check-In Complete</string>
+</resources>

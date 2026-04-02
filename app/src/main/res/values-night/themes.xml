@@ -1,0 +1,14 @@
+<resources>
+    <!-- Whoopie dark theme — same palette as light, no overrides needed -->
+    <style name="Theme.Client" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/whoopie_primary</item>
+        <item name="colorPrimaryVariant">@color/whoopie_primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/whoopie_cyan</item>
+        <item name="colorSecondaryVariant">@color/whoopie_primary_dark</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:statusBarColor">@color/whoopie_bg</item>
+        <item name="android:navigationBarColor">@color/whoopie_bg</item>
+        <item name="android:windowBackground">@color/whoopie_bg</item>
+    </style>
+</resources>
